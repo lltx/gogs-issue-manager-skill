@@ -1,0 +1,23 @@
+{
+  "skill_name": "gogs-issue-manager",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我查看一下 pig/pigx 仓库中所有打开的 issue",
+      "expected_output": "应该返回一个格式化的表格，显示所有打开状态的 issue，包括 issue 编号、标题、状态、创建日期和评论数",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "关闭 pig/pigx 仓库的 issue #42，这个问题已经解决了",
+      "expected_output": "应该成功关闭 issue #42，并确认操作成功，显示更新后的 issue 状态",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "在 https://git.pig4cloud.com/pig/pigx/issues/15 这个 issue 上添加评论：'已经在最新版本中修复，请更新后测试'",
+      "expected_output": "应该成功在 issue #15 上添加指定的评论，并确认评论已添加",
+      "files": []
+    }
+  ]
+}
